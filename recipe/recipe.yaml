@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 2.1.0
+  version: "2.1.1"
   python_min: '3.10'
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pylhe/pylhe-${{ version }}.tar.gz
-  sha256: bdbc359831c239f36069a2ea1d6209c16bf20aaddb407b3994ed362ac640c64b
+  sha256: f19264544f7c3c06d9e64f9b9afad5309d7b40c2458303dabfbe4bf63eff5414
 
 build:
   number: 0
