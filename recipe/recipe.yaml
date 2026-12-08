@@ -9,7 +9,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/p/pylhe/pylhe-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/p/pylhe/pylhe-${{ version }}.tar.gz
   sha256: f19264544f7c3c06d9e64f9b9afad5309d7b40c2458303dabfbe4bf63eff5414
 
 build:
